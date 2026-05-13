@@ -1,0 +1,10 @@
+streamlit
+pandas
+scikit-learn
+folium
+streamlit-folium
+plotly
+seaborn
+matplotlib
+scipy
+openpyxl

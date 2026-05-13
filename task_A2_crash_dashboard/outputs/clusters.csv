@@ -1,0 +1,259 @@
+Accident_ID,District,Police_Station,Accident_DateTime,Latitude,Longitude,Road_Name,Road_Classification,Severity,No_of_Vehicles,Drivers_Killed,Drivers_Grievous_Injury,Drivers_Minor_Injury,Passengers_Killed,Passengers_Grievous_Injury,Passengers_Minor_Injury,Pedestrians_Killed,Pedestrians_Grievous_Injury,Pedestrians_Minor_Injury,Collision_Type,Collision_Feature,Weather_Condition,Light_Condition,Visibility,Traffic_Violation,Cluster
+ACC00008,Gandhinagar,Dehgam PS,2022-01-01 16:58:00,22.976381,71.298276,SH-6,National Highway,Grievous,3.0,0,2.0,0,0,0,1.0,0,0,0.0,Rear-End,Curve,Hazy,Daylight,Poor,Overloading,16
+ACC00009,Bhavnagar,Bhavnagar City PS,2021-06-25 23:31:00,24.598729,68.892291,City Road,State Highway,Minor,2.0,0,0.0,3,0,0,1.0,0,0,1.0,Hit & Run,Curve,Foggy,Dawn/Dusk,Moderate,Unknown,10
+ACC00013,Surat,Katargam PS,2023-02-16 00:24:00,23.706725,70.764947,Expressway,District Road,Minor,2.0,0,0.0,1,0,0,2.0,0,0,0.0,Pedestrian Hit,Pothole Area,Cloudy,Night - Street Light On,Moderate,Mobile Phone Use,2
+ACC00016,Bharuch,Bharuch City PS,2022-05-16 11:18:00,23.935227,71.95357,NH-8,District Road,Grievous,3.0,0,1.0,0,0,2,2.0,0,1,0.0,Single Vehicle,Pothole Area,Hazy,Night - No Street Light,Good,Signal Jumping,40
+ACC00017,Gandhinagar,Dehgam PS,2022-03-08 22:21:00,23.017495,71.177751,SH-41,National Highway,Damage Only,2.0,0,0.0,0,0,0,0.0,0,0,0.0,Head-On,Bridge,Foggy,Daylight,Good,No Helmet,16
+ACC00019,Gandhinagar,Mansa PS,2021-03-23 11:13:00,23.167894,71.627266,SH-41,State Highway,Fatal,4.0,0,2.0,1,0,0,2.0,1,0,1.0,Hit & Run,Pothole Area,Rainy,Night - Street Light On,Moderate,Signal Jumping,21
+ACC00029,Gandhinagar,Kalol PS,2023-05-09 17:47:00,23.779394,71.175846,SH-14,National Highway,Grievous,2.0,0,3.0,2,0,1,0.0,0,0,0.0,Hit & Run,Bridge,Foggy,Dawn/Dusk,Moderate,Overloading,33
+ACC00037,Rajkot,Kalawad PS,2022-07-21 23:37:00,22.51333,68.733314,SH-6,National Highway,Damage Only,1.0,0,0.0,0,0,0,0.0,0,0,0.0,Side Impact,Curve,Foggy,Daylight,Moderate,Mobile Phone Use,0
+ACC00043,Bharuch,Bharuch City PS,2021-11-26 10:26:00,21.425802,73.225466,Airport Road,State Highway,Grievous,1.0,0,3.0,2,0,1,1.0,0,0,0.0,Head-On,Junction/Intersection,Foggy,Night - No Street Light,Good,No Seatbelt,15
+ACC00052,Surat,Adajan PS,2022-07-17 00:36:00,23.680233,73.836887,Expressway,State Highway,Minor,2.0,0,0.0,3,0,0,1.0,0,0,0.0,Hit & Run,Junction/Intersection,Rainy,Night - No Street Light,Moderate,Unknown,1
+ACC00062,Anand,Borsad PS,2022-04-13 13:21:00,21.934159,70.069055,SH-20,State Highway,Fatal,1.0,0,0.0,1,1,0,1.0,0,0,1.0,Single Vehicle,Curve,Unknown,Dawn/Dusk,Good,Drunk Driving,29
+ACC00063,Anand,Khambhat PS,2024-09-24 13:55:00,20.336652,70.068428,NH-27,State Highway,Minor,3.0,0,0.0,3,0,0,1.0,0,0,0.0,Rollover,Curve,Unknown,Dawn/Dusk,Moderate,Drunk Driving,9
+ACC00084,Gandhinagar,Mansa PS,2021-04-08 20:21:00,23.776975,70.620137,Bypass Road,State Highway,Grievous,3.0,0,3.0,0,0,0,1.0,0,0,1.0,Hit & Run,Curve,Cloudy,Dawn/Dusk,Poor,Unknown,2
+ACC00089,Bharuch,Amod PS,2024-03-18 11:29:00,22.637576,68.643158,SH-14,Urban Road,Grievous,1.0,0,2.0,0,0,0,2.0,0,1,1.0,Hit & Run,Pothole Area,Cloudy,Dawn/Dusk,Unknown,Unknown,0
+ACC00090,Junagadh,Veraval PS,2021-09-20 17:40:00,23.631796,71.268042,SH-41,Rural Road,Fatal,3.0,2,0.0,1,0,0,1.0,1,0,1.0,Head-On,Speed Breaker,Rainy,Night - No Street Light,Moderate,Signal Jumping,3
+ACC00096,Ahmedabad,Bodakdev PS,2023-02-04 10:35:00,23.57284,71.307472,Airport Road,National Highway,Damage Only,3.0,0,0.0,0,0,0,0.0,0,0,0.0,Head-On,Unknown,Rainy,Night - No Street Light,Unknown,Unknown,3
+ACC00097,Vadodara,Gotri PS,2023-11-22 04:20:00,21.565238,71.983953,SH-41,Rural Road,Minor,1.0,0,0.0,2,0,0,1.0,0,0,0.0,Side Impact,Speed Breaker,Hazy,Dawn/Dusk,Poor,Overloading,19
+ACC00100,Mehsana,Patan PS,2023-02-11 10:11:00,22.552384,72.357972,SH-41,Urban Road,Minor,2.0,0,0.0,2,0,0,2.0,0,0,1.0,Single Vehicle,Flyover,Unknown,Night - No Street Light,Unknown,Wrong Side Driving,4
+ACC00101,Rajkot,Kalavad Road PS,2022-08-15 22:13:00,22.349414,71.631072,NH-8,District Road,Fatal,2.0,1,1.0,0,0,2,1.0,1,1,1.0,Single Vehicle,Straight Road,Hazy,Dawn/Dusk,Unknown,No Helmet,24
+ACC00102,Rajkot,Mavdi PS,2024-01-09 08:59:00,21.349459,72.767613,SH-6,National Highway,Damage Only,4.0,0,0.0,0,0,0,1.0,0,0,0.0,Rear-End,Speed Breaker,Rainy,Night - Street Light On,Good,Drunk Driving,5
+ACC00106,Gandhinagar,Kalol PS,2022-04-28 14:48:00,21.616276,71.709127,SH-14,District Road,Minor,2.0,0,0.0,2,0,0,2.0,0,0,1.0,Single Vehicle,Curve,Clear,Daylight,Unknown,Mobile Phone Use,42
+ACC00116,Gandhinagar,Sector 21 PS,2022-03-10 06:47:00,24.698031,69.628337,Industrial Road,Urban Road,Minor,4.0,0,0.0,3,0,0,2.0,0,0,1.0,Single Vehicle,Curve,Hazy,Night - No Street Light,Poor,No Seatbelt,32
+ACC00118,Gandhinagar,Dehgam PS,2024-04-11 18:46:00,20.801092,70.492991,SH-41,National Highway,Minor,4.0,0,0.0,2,0,0,0.0,0,0,1.0,Rear-End,Pothole Area,Unknown,Night - No Street Light,Poor,Overloading,6
+ACC00123,Gandhinagar,Dehgam PS,2024-02-29 21:02:00,24.011967,71.250296,SH-6,National Highway,Damage Only,2.0,0,0.0,0,0,0,0.0,0,0,0.0,Rollover,Flyover,Unknown,Dawn/Dusk,Good,Mobile Phone Use,7
+ACC00125,Ahmedabad,Chandkheda PS,2024-05-24 19:38:00,23.658353,69.82196,Bypass Road,Rural Road,Damage Only,4.0,0,0.0,0,0,0,0.0,0,0,0.0,Hit & Run,Speed Breaker,Cloudy,Dawn/Dusk,Moderate,Unknown,8
+ACC00141,Bhavnagar,Palitana PS,2021-12-06 19:08:00,23.842237,71.691468,Airport Road,Urban Road,Grievous,3.0,0,3.0,2,0,0,1.0,0,0,1.0,Side Impact,Curve,Foggy,Night - No Street Light,Poor,Unknown,17
+ACC00148,Anand,Khambhat PS,2024-08-16 01:50:00,24.491489,68.810285,Bypass Road,National Highway,Minor,4.0,0,0.0,3,0,0,1.0,0,0,1.0,Single Vehicle,Speed Breaker,Clear,Night - No Street Light,Poor,Signal Jumping,10
+ACC00150,Ahmedabad,Chandkheda PS,2021-06-11 16:58:00,23.817076,70.561608,City Road,District Road,Fatal,2.0,1,0.0,1,0,2,1.0,0,1,0.0,Pedestrian Hit,Pothole Area,Unknown,Daylight,Poor,No Seatbelt,2
+ACC00171,Ahmedabad,Naranpura PS,2022-02-28 05:40:00,20.476906,70.042626,Ring Road,District Road,Minor,3.0,0,0.0,2,0,0,1.0,0,0,0.0,Hit & Run,Pothole Area,Foggy,Daylight,Unknown,Signal Jumping,9
+ACC00175,Anand,Vallabh Vidyanagar PS,2021-10-31 18:37:00,24.538226,68.765499,NH-8,State Highway,Minor,4.0,0,0.0,3,0,0,1.0,0,0,1.0,Head-On,Flyover,Hazy,Night - No Street Light,Unknown,Mobile Phone Use,10
+ACC00182,Gandhinagar,Sector 21 PS,2023-09-14 02:21:00,23.046736,69.745226,Expressway,District Road,Minor,4.0,0,0.0,3,0,0,1.0,0,0,0.0,Single Vehicle,Curve,Hazy,Night - Street Light On,Good,Unknown,27
+ACC00188,Vadodara,Sayajigunj PS,2021-04-04 09:18:00,22.493327,70.832091,City Road,National Highway,Grievous,1.0,0,1.0,0,0,0,2.0,0,0,0.0,Rear-End,Bridge,Foggy,Night - Street Light On,Moderate,No Seatbelt,11
+ACC00194,Anand,Vallabh Vidyanagar PS,2021-08-20 04:44:00,24.615218,68.753393,Industrial Road,State Highway,Grievous,1.0,0,3.0,2,0,1,0.0,0,0,1.0,Hit & Run,Pothole Area,Cloudy,Night - Street Light On,Unknown,No Helmet,10
+ACC00216,Gandhinagar,Dehgam PS,2021-05-23 06:20:00,21.610392,72.468786,NH-53,National Highway,Minor,3.0,0,0.0,1,0,0,0.0,0,0,1.0,Rollover,Flyover,Foggy,Dawn/Dusk,Moderate,Over Speeding,12
+ACC00222,Rajkot,Mavdi PS,2022-01-18 05:23:00,23.857993,70.712066,SH-20,State Highway,Grievous,2.0,0,2.0,2,0,0,0.0,0,0,0.0,Single Vehicle,Pothole Area,Cloudy,Dawn/Dusk,Moderate,Unknown,2
+ACC00225,Vadodara,Sayajigunj PS,2021-02-03 06:33:00,22.420054,69.042236,NH-27,State Highway,Fatal,4.0,2,2.0,1,0,1,1.0,0,1,0.0,Rear-End,Speed Breaker,Hazy,Daylight,Good,Drunk Driving,13
+ACC00227,Surat,Piplod PS,2023-12-07 03:33:00,22.477519,72.43293,SH-20,State Highway,Damage Only,4.0,0,0.0,0,0,0,1.0,0,0,0.0,Hit & Run,Curve,Cloudy,Night - No Street Light,Poor,Unknown,4
+ACC00229,Mehsana,Unjha PS,2021-07-25 06:32:00,21.656814,72.491462,Expressway,National Highway,Minor,4.0,0,0.0,1,0,0,0.0,0,0,1.0,Head-On,Pothole Area,Clear,Daylight,Moderate,Overloading,12
+ACC00233,Mehsana,Kadi PS,2024-02-28 15:49:00,21.66244,72.394046,Industrial Road,Rural Road,Grievous,2.0,0,3.0,2,0,1,0.0,0,1,1.0,Pedestrian Hit,Unknown,Clear,Night - No Street Light,Good,No Seatbelt,12
+ACC00234,Junagadh,Manavadar PS,2021-01-20 22:53:00,21.421532,72.817365,SH-20,State Highway,Damage Only,3.0,0,0.0,0,0,0,0.0,0,0,0.0,Head-On,Curve,Cloudy,Night - No Street Light,Poor,Wrong Side Driving,5
+ACC00245,Gandhinagar,Kalol PS,2024-07-07 04:08:00,20.884797,70.3481,SH-20,Rural Road,Damage Only,2.0,0,0.0,0,0,0,0.0,0,0,0.0,Pedestrian Hit,Flyover,Hazy,Night - No Street Light,Unknown,Signal Jumping,28
+ACC00249,Gandhinagar,Dehgam PS,2023-10-05 06:20:00,22.477519,71.470316,NH-53,District Road,Fatal,1.0,0,1.0,0,0,1,1.0,1,1,1.0,Head-On,Curve,Unknown,Dawn/Dusk,Good,Wrong Side Driving,14
+ACC00250,Mehsana,Mehsana City PS,2022-11-08 02:53:00,20.772004,70.572257,Airport Road,Rural Road,Damage Only,2.0,0,0.0,0,0,0,0.0,0,0,0.0,Hit & Run,Flyover,Foggy,Dawn/Dusk,Good,Drunk Driving,6
+ACC00256,Ahmedabad,Bapunagar PS,2023-03-05 06:33:00,23.622377,69.883713,Ring Road,District Road,Minor,2.0,0,0.0,1,0,0,0.0,0,0,0.0,Single Vehicle,Straight Road,Hazy,Daylight,Good,Signal Jumping,8
+ACC00263,Mehsana,Patan PS,2021-07-15 19:41:00,23.461631,68.594408,NH-48,Urban Road,Minor,1.0,0,0.0,3,0,0,2.0,0,0,0.0,Pedestrian Hit,Flyover,Cloudy,Dawn/Dusk,Good,Wrong Side Driving,18
+ACC00272,Mehsana,Patan PS,2021-09-27 06:41:00,22.590228,73.534302,SH-14,State Highway,Minor,2.0,0,0.0,2,0,0,0.0,0,0,0.0,Single Vehicle,Speed Breaker,Rainy,Dawn/Dusk,Moderate,Unknown,20
+ACC00274,Bhavnagar,Sihor PS,2022-04-18 21:01:00,23.26545,71.264645,Industrial Road,National Highway,Minor,2.0,0,0.0,1,0,0,0.0,0,0,0.0,Hit & Run,Junction/Intersection,Rainy,Dawn/Dusk,Unknown,Overloading,31
+ACC00281,Ahmedabad,Bapunagar PS,2024-05-14 00:15:00,21.37932,73.266765,SH-6,Urban Road,Grievous,1.0,0,3.0,2,0,1,1.0,0,0,1.0,Head-On,Straight Road,Unknown,Night - No Street Light,Good,Signal Jumping,15
+ACC00288,Vadodara,Gotri PS,2021-08-28 09:45:00,23.365264,68.646826,SH-6,Urban Road,Damage Only,3.0,0,0.0,0,0,0,0.0,0,0,0.0,Side Impact,Junction/Intersection,Rainy,Night - No Street Light,Moderate,Drunk Driving,18
+ACC00295,Ahmedabad,Chandkheda PS,2024-02-13 20:04:00,22.55063,70.704684,Industrial Road,National Highway,Grievous,4.0,0,3.0,1,0,2,1.0,0,0,0.0,Rear-End,Bridge,Cloudy,Daylight,Poor,Wrong Side Driving,11
+ACC00301,Junagadh,Manavadar PS,2023-01-22 01:02:00,23.34246,71.133657,Expressway,National Highway,Grievous,1.0,0,3.0,2,0,0,0.0,0,0,1.0,Head-On,Pothole Area,Hazy,Night - No Street Light,Unknown,Unknown,31
+ACC00311,Bhavnagar,Talaja PS,2023-07-03 00:57:00,23.103181,71.250296,NH-48,National Highway,Grievous,1.0,0,3.0,2,0,1,1.0,0,1,1.0,Single Vehicle,Curve,Unknown,Night - No Street Light,Unknown,Unknown,16
+ACC00312,Ahmedabad,Bapunagar PS,2022-04-08 00:24:00,23.862693,71.673636,SH-20,State Highway,Minor,3.0,0,0.0,1,0,0,1.0,0,0,0.0,Side Impact,Bridge,Clear,Daylight,Poor,Unknown,17
+ACC00319,Rajkot,Mavdi PS,2024-06-04 22:02:00,23.399114,68.654534,SH-41,District Road,Grievous,1.0,0,2.0,2,0,2,2.0,0,1,0.0,Pedestrian Hit,Bridge,Clear,Night - Street Light On,Moderate,Drunk Driving,18
+ACC00320,Rajkot,Kalavad Road PS,2021-04-19 06:07:00,23.252121,71.088801,NH-53,State Highway,Grievous,4.0,0,0.0,1,0,1,1.0,0,0,0.0,Rear-End,Straight Road,Clear,Night - No Street Light,Poor,Wrong Side Driving,31
+ACC00323,Vadodara,Sayajigunj PS,2023-08-12 14:26:00,21.68045,71.902907,NH-8,National Highway,Damage Only,4.0,0,0.0,0,0,0,0.0,0,0,0.0,Pedestrian Hit,Speed Breaker,Rainy,Night - Street Light On,Good,No Seatbelt,19
+ACC00324,Rajkot,Bhaktinagar PS,2023-08-28 14:17:00,22.477519,73.59737,SH-6,District Road,Minor,1.0,0,0.0,1,0,0,1.0,0,0,0.0,Side Impact,Curve,Hazy,Night - Street Light On,Good,No Seatbelt,20
+ACC00328,Bharuch,Vagra PS,2024-06-21 01:23:00,23.081594,71.632777,NH-8,State Highway,Fatal,2.0,2,1.0,1,0,2,2.0,1,1,1.0,Rear-End,Junction/Intersection,Rainy,Daylight,Unknown,Unknown,21
+ACC00339,Gandhinagar,Dehgam PS,2023-10-02 01:52:00,23.939092,71.623471,Bypass Road,National Highway,Grievous,4.0,0,3.0,0,0,1,2.0,0,0,1.0,Rear-End,Unknown,Clear,Night - Street Light On,Poor,Mobile Phone Use,17
+ACC00345,Ahmedabad,Bodakdev PS,2024-11-15 03:04:00,22.477519,70.816859,SH-6,Urban Road,Grievous,3.0,0,1.0,0,0,2,1.0,0,0,0.0,Head-On,Unknown,Unknown,Daylight,Unknown,Drunk Driving,11
+ACC00346,Ahmedabad,Bapunagar PS,2022-02-25 18:57:00,23.184763,69.017009,Expressway,State Highway,Minor,1.0,0,0.0,1,0,0,2.0,0,0,0.0,Side Impact,Junction/Intersection,Foggy,Night - Street Light On,Moderate,Unknown,22
+ACC00347,Junagadh,Keshod PS,2022-01-28 09:10:00,22.570782,68.72172,SH-6,District Road,Grievous,1.0,0,2.0,0,0,1,1.0,0,0,0.0,Rollover,Bridge,Foggy,Night - Street Light On,Unknown,Unknown,0
+ACC00354,Anand,Borsad PS,2021-08-13 18:43:00,22.647406,71.059856,Airport Road,State Highway,Damage Only,4.0,0,0.0,0,0,0,1.0,0,0,0.0,Pedestrian Hit,Straight Road,Cloudy,Night - No Street Light,Unknown,Unknown,23
+ACC00356,Bharuch,Bharuch City PS,2024-09-16 07:15:00,21.535658,72.434345,SH-41,Urban Road,Minor,4.0,0,0.0,3,0,0,2.0,0,0,1.0,Side Impact,Curve,Clear,Night - No Street Light,Good,Overloading,12
+ACC00362,Rajkot,Rajkot Central PS,2021-11-04 06:01:00,23.905253,71.626898,Ring Road,National Highway,Minor,1.0,0,0.0,2,0,0,1.0,0,0,0.0,Hit & Run,Straight Road,Rainy,Night - Street Light On,Poor,Signal Jumping,17
+ACC00370,Vadodara,Waghodiya PS,2021-12-22 21:37:00,23.777832,70.711327,NH-53,State Highway,Grievous,2.0,0,2.0,0,0,1,1.0,0,0,0.0,Hit & Run,Flyover,Hazy,Night - Street Light On,Good,Over Speeding,2
+ACC00376,Junagadh,Veraval PS,2023-06-12 05:20:00,22.359864,71.600751,City Road,National Highway,Damage Only,2.0,0,0.0,0,0,0,0.0,0,0,0.0,Single Vehicle,Straight Road,Rainy,Night - Street Light On,Good,Wrong Side Driving,24
+ACC00380,Rajkot,Rajkot Central PS,2024-08-11 09:20:00,23.52148,71.894437,NH-27,Urban Road,Minor,2.0,0,0.0,2,0,0,1.0,0,0,1.0,Hit & Run,Curve,Cloudy,Daylight,Good,Wrong Side Driving,25
+ACC00387,Vadodara,Sayajigunj PS,2022-01-26 03:52:00,22.477519,73.511776,SH-6,National Highway,Grievous,3.0,0,1.0,1,0,1,1.0,0,0,0.0,Hit & Run,Pothole Area,Rainy,Dawn/Dusk,Moderate,Drunk Driving,20
+ACC00394,Bharuch,Ankleshwar PS,2021-09-09 06:28:00,23.638409,71.250296,SH-41,District Road,Minor,3.0,0,0.0,3,0,0,1.0,0,0,1.0,Pedestrian Hit,Junction/Intersection,Hazy,Night - Street Light On,Good,Mobile Phone Use,3
+ACC00395,Rajkot,Mavdi PS,2023-12-21 13:50:00,23.788136,70.678649,Bypass Road,District Road,Damage Only,1.0,0,0.0,0,0,0,0.0,0,0,0.0,Pedestrian Hit,Pothole Area,Foggy,Daylight,Unknown,Signal Jumping,2
+ACC00407,Rajkot,Bhaktinagar PS,2024-01-15 18:48:00,22.723124,71.097765,NH-48,National Highway,Damage Only,2.0,0,0.0,0,0,0,0.0,0,0,0.0,Head-On,Speed Breaker,Rainy,Daylight,Poor,Wrong Side Driving,23
+ACC00416,Mehsana,Patan PS,2022-03-05 00:12:00,23.036806,69.84729,Airport Road,State Highway,Minor,2.0,0,0.0,3,0,0,0.0,0,0,0.0,Hit & Run,Curve,Unknown,Night - Street Light On,Good,Unknown,27
+ACC00419,Bharuch,Jhagadia PS,2021-05-09 20:40:00,22.307846,71.832944,City Road,Rural Road,Grievous,1.0,0,3.0,1,0,0,0.0,0,0,1.0,Side Impact,Curve,Clear,Dawn/Dusk,Moderate,No Helmet,30
+ACC00421,Junagadh,Junagadh City PS,2022-08-27 12:25:00,23.559031,71.877328,City Road,National Highway,Minor,1.0,0,0.0,2,0,0,2.0,0,0,0.0,Rollover,Unknown,Cloudy,Dawn/Dusk,Unknown,Unknown,25
+ACC00440,Junagadh,Veraval PS,2024-03-11 15:29:00,20.27979,72.171685,Bypass Road,National Highway,Grievous,2.0,0,3.0,0,0,1,2.0,0,1,1.0,Side Impact,Pothole Area,Foggy,Dawn/Dusk,Moderate,No Seatbelt,36
+ACC00454,Mehsana,Kadi PS,2023-05-02 12:47:00,22.351935,71.806347,Ring Road,Urban Road,Grievous,3.0,0,2.0,2,0,2,2.0,0,1,1.0,Head-On,Straight Road,Cloudy,Night - Street Light On,Moderate,No Seatbelt,30
+ACC00455,Surat,Adajan PS,2023-05-19 23:15:00,20.258735,72.075002,City Road,State Highway,Grievous,2.0,0,1.0,1,0,2,2.0,0,0,0.0,Head-On,Pothole Area,Rainy,Night - No Street Light,Unknown,Unknown,36
+ACC00456,Ahmedabad,Naranpura PS,2024-08-12 22:58:00,23.347921,68.606194,SH-6,District Road,Grievous,3.0,0,2.0,2,0,0,2.0,0,1,0.0,Hit & Run,Bridge,Foggy,Night - No Street Light,Unknown,Unknown,18
+ACC00461,Anand,Vallabh Vidyanagar PS,2021-02-22 19:07:00,21.385551,73.234826,SH-20,Urban Road,Minor,3.0,0,0.0,1,0,0,2.0,0,0,1.0,Hit & Run,Pothole Area,Cloudy,Dawn/Dusk,Moderate,Over Speeding,15
+ACC00467,Vadodara,Gotri PS,2022-08-04 04:47:00,23.785942,71.872946,SH-14,Rural Road,Minor,3.0,0,0.0,3,0,0,1.0,0,0,0.0,Rollover,Straight Road,Foggy,Dawn/Dusk,Moderate,Overloading,40
+ACC00471,Ahmedabad,Chandkheda PS,2023-08-29 05:03:00,22.471002,70.833075,NH-53,State Highway,Minor,4.0,0,0.0,2,0,0,2.0,0,0,0.0,Single Vehicle,Curve,Clear,Daylight,Moderate,No Seatbelt,11
+ACC00473,Gandhinagar,Sector 21 PS,2024-04-29 05:24:00,23.065145,71.699966,NH-27,State Highway,Fatal,4.0,2,2.0,0,2,2,1.0,1,0,0.0,Side Impact,Flyover,Hazy,Night - Street Light On,Unknown,Over Speeding,21
+ACC00475,Ahmedabad,Bapunagar PS,2022-09-04 11:34:00,24.594674,69.664524,NH-48,Urban Road,Minor,4.0,0,0.0,3,0,0,1.0,0,0,1.0,Rollover,Junction/Intersection,Unknown,Dawn/Dusk,Moderate,Unknown,32
+ACC00479,Bharuch,Jhagadia PS,2022-07-14 04:55:00,21.358775,74.270757,SH-6,District Road,Fatal,4.0,0,2.0,1,2,2,1.0,1,0,0.0,Hit & Run,Flyover,Clear,Night - Street Light On,Poor,Unknown,26
+ACC00483,Junagadh,Veraval PS,2022-05-16 23:42:00,23.887472,71.427102,Industrial Road,State Highway,Grievous,3.0,0,0.0,0,0,0,1.0,0,1,1.0,Head-On,Curve,Unknown,Night - Street Light On,Moderate,Drunk Driving,17
+ACC00491,Rajkot,Kalavad Road PS,2023-05-23 15:03:00,23.061817,69.79625,SH-14,State Highway,Minor,1.0,0,0.0,1,0,0,2.0,0,0,0.0,Side Impact,Curve,Foggy,Daylight,Moderate,Over Speeding,27
+ACC00497,Vadodara,Fatehgunj PS,2021-04-04 17:15:00,23.042231,69.849866,NH-53,State Highway,Minor,1.0,0,0.0,1,0,0,2.0,0,0,1.0,Side Impact,Straight Road,Unknown,Night - Street Light On,Moderate,Unknown,27
+ACC00501,Surat,Katargam PS,2022-05-24 02:17:00,22.985968,71.250296,NH-48,National Highway,Minor,4.0,0,0.0,3,0,0,1.0,0,0,0.0,Pedestrian Hit,Pothole Area,Foggy,Daylight,Moderate,Signal Jumping,16
+ACC00504,Bharuch,Bharuch City PS,2021-03-30 19:09:00,22.540211,72.38043,NH-53,Urban Road,Damage Only,4.0,0,0.0,0,0,0,0.0,0,0,0.0,Single Vehicle,Speed Breaker,Foggy,Night - No Street Light,Good,Mobile Phone Use,4
+ACC00505,Bharuch,Jhagadia PS,2024-12-27 02:50:00,22.477519,69.036451,City Road,State Highway,Minor,4.0,0,0.0,3,0,0,1.0,0,0,0.0,Rear-End,Bridge,Cloudy,Dawn/Dusk,Good,Drunk Driving,13
+ACC00506,Ahmedabad,Chandkheda PS,2021-09-19 05:49:00,21.568853,72.468551,Ring Road,State Highway,Damage Only,4.0,0,0.0,0,0,0,0.0,0,0,0.0,Rollover,Junction/Intersection,Rainy,Night - Street Light On,Unknown,No Seatbelt,12
+ACC00508,Vadodara,Waghodiya PS,2023-08-01 04:53:00,24.57037,69.627734,SH-41,Urban Road,Damage Only,4.0,0,0.0,0,0,0,0.0,0,0,0.0,Rear-End,Curve,Clear,Night - Street Light On,Unknown,Over Speeding,32
+ACC00510,Junagadh,Veraval PS,2023-08-21 13:46:00,23.694426,69.906645,NH-53,Rural Road,Fatal,4.0,1,2.0,1,2,1,1.0,1,1,0.0,Head-On,Straight Road,Hazy,Night - Street Light On,Moderate,Over Speeding,8
+ACC00517,Mehsana,Mehsana City PS,2023-07-21 10:10:00,20.842773,70.388968,NH-27,State Highway,Fatal,4.0,2,0.0,1,0,1,1.0,0,1,1.0,Head-On,Flyover,Cloudy,Night - No Street Light,Unknown,Mobile Phone Use,28
+ACC00525,Bharuch,Jhagadia PS,2021-02-03 09:57:00,23.867637,71.244523,Bypass Road,Urban Road,Fatal,2.0,1,2.0,0,1,0,2.0,1,1,1.0,Hit & Run,Junction/Intersection,Hazy,Dawn/Dusk,Poor,Drunk Driving,33
+ACC00530,Rajkot,Rajkot Central PS,2021-07-11 00:27:00,22.477519,69.064206,Industrial Road,District Road,Minor,4.0,0,0.0,3,0,0,2.0,0,0,1.0,Single Vehicle,Straight Road,Hazy,Dawn/Dusk,Good,Signal Jumping,13
+ACC00561,Rajkot,Rajkot Central PS,2023-08-29 00:53:00,21.897284,69.98952,Bypass Road,Urban Road,Damage Only,1.0,0,0.0,0,0,0,0.0,0,0,0.0,Rear-End,Flyover,Hazy,Night - No Street Light,Unknown,Unknown,29
+ACC00562,Anand,Vallabh Vidyanagar PS,2024-07-26 00:11:00,23.525153,71.322544,Expressway,Urban Road,Damage Only,4.0,0,0.0,0,0,0,0.0,0,0,0.0,Rollover,Bridge,Foggy,Night - No Street Light,Good,Unknown,3
+ACC00569,Mehsana,Kadi PS,2024-07-04 12:55:00,20.459462,69.97883,NH-27,Urban Road,Minor,3.0,0,0.0,2,0,0,1.0,0,0,1.0,Hit & Run,Speed Breaker,Hazy,Night - No Street Light,Good,Wrong Side Driving,9
+ACC00570,Ahmedabad,Maninagar PS,2022-08-13 02:34:00,24.024698,71.250296,Ring Road,District Road,Minor,1.0,0,0.0,1,0,0,1.0,0,0,1.0,Rollover,Pothole Area,Clear,Dawn/Dusk,Poor,Unknown,7
+ACC00579,Anand,Petlad PS,2021-04-18 21:19:00,23.609783,73.83334,NH-8,National Highway,Damage Only,4.0,0,0.0,0,0,0,0.0,0,0,0.0,Side Impact,Junction/Intersection,Hazy,Night - Street Light On,Good,No Helmet,1
+ACC00585,Bharuch,Amod PS,2023-01-08 10:26:00,21.823692,69.952597,NH-48,National Highway,Grievous,2.0,0,3.0,1,0,2,2.0,0,0,1.0,Rear-End,Junction/Intersection,Rainy,Daylight,Good,Unknown,29
+ACC00595,Anand,Borsad PS,2022-06-23 02:55:00,21.380885,74.201169,NH-8,State Highway,Minor,3.0,0,0.0,2,0,0,1.0,0,0,0.0,Head-On,Curve,Unknown,Daylight,Poor,Signal Jumping,26
+ACC00613,Bharuch,Amod PS,2023-04-06 08:35:00,23.133091,69.060257,Expressway,State Highway,Minor,4.0,0,0.0,2,0,0,2.0,0,0,0.0,Rear-End,Junction/Intersection,Hazy,Daylight,Moderate,Unknown,22
+ACC00624,Gandhinagar,Sector 7 PS,2022-12-02 22:32:00,23.518406,71.333616,SH-6,National Highway,Fatal,2.0,1,2.0,1,2,2,1.0,1,1,0.0,Side Impact,Junction/Intersection,Clear,Daylight,Moderate,Overloading,3
+ACC00645,Mehsana,Unjha PS,2024-11-01 19:28:00,23.765066,71.251354,NH-27,National Highway,Fatal,1.0,2,1.0,1,0,1,0.0,1,0,0.0,Pedestrian Hit,Junction/Intersection,Rainy,Night - Street Light On,Unknown,Drunk Driving,33
+ACC00648,Vadodara,Fatehgunj PS,2023-12-05 09:01:00,21.805915,69.934675,Expressway,Urban Road,Grievous,2.0,0,3.0,0,0,1,1.0,0,0,1.0,Rear-End,Junction/Intersection,Cloudy,Dawn/Dusk,Poor,Signal Jumping,29
+ACC00649,Surat,Katargam PS,2024-04-09 09:09:00,21.293337,72.796381,Airport Road,National Highway,Fatal,3.0,1,0.0,1,1,1,1.0,0,0,0.0,Hit & Run,Curve,Foggy,Night - Street Light On,Poor,Unknown,5
+ACC00651,Ahmedabad,Chandkheda PS,2023-11-06 02:17:00,22.559868,73.597478,NH-8,National Highway,Damage Only,2.0,0,0.0,0,0,0,1.0,0,0,0.0,Head-On,Speed Breaker,Rainy,Night - Street Light On,Poor,Signal Jumping,20
+ACC00652,Rajkot,Kalawad PS,2021-12-30 01:38:00,21.376392,72.720025,NH-27,National Highway,Minor,4.0,0,0.0,2,0,0,0.0,0,0,0.0,Rear-End,Straight Road,Rainy,Night - Street Light On,Moderate,Unknown,5
+ACC00653,Bharuch,Bharuch City PS,2022-02-07 15:07:00,22.289765,71.813068,Industrial Road,Urban Road,Damage Only,2.0,0,0.0,0,0,0,0.0,0,0,0.0,Hit & Run,Straight Road,Hazy,Dawn/Dusk,Good,Overloading,30
+ACC00660,Mehsana,Patan PS,2023-08-21 01:49:00,23.263884,71.16836,SH-14,National Highway,Fatal,3.0,1,0.0,1,1,0,2.0,0,1,1.0,Rollover,Straight Road,Clear,Daylight,Poor,Mobile Phone Use,31
+ACC00663,Junagadh,Veraval PS,2024-01-09 15:18:00,23.01812,71.661433,Airport Road,Rural Road,Grievous,3.0,0,3.0,0,0,1,1.0,0,1,0.0,Pedestrian Hit,Curve,Hazy,Daylight,Unknown,Unknown,21
+ACC00681,Vadodara,Manjalpur PS,2021-09-10 23:47:00,23.19266,68.997173,SH-14,Rural Road,Grievous,4.0,0,3.0,0,0,1,1.0,0,1,0.0,Pedestrian Hit,Pothole Area,Clear,Night - No Street Light,Good,Unknown,22
+ACC00684,Bhavnagar,Palitana PS,2024-09-25 08:06:00,23.9008,71.921836,Industrial Road,Urban Road,Damage Only,1.0,0,0.0,0,0,0,0.0,0,0,0.0,Hit & Run,Flyover,Unknown,Dawn/Dusk,Good,Unknown,40
+ACC00693,Junagadh,Keshod PS,2023-08-11 08:36:00,22.217099,71.823696,NH-27,Urban Road,Grievous,2.0,0,3.0,0,0,0,1.0,0,1,1.0,Rear-End,Unknown,Cloudy,Daylight,Poor,Overloading,30
+ACC00695,Vadodara,Fatehgunj PS,2022-05-25 19:49:00,20.924968,72.191264,Bypass Road,Rural Road,Minor,3.0,0,0.0,3,0,0,1.0,0,0,0.0,Single Vehicle,Straight Road,Clear,Dawn/Dusk,Unknown,No Seatbelt,39
+ACC00697,Vadodara,Sayajigunj PS,2023-12-20 00:00:00,21.508814,71.678896,SH-20,National Highway,Minor,2.0,0,0.0,2,0,0,0.0,0,0,0.0,Pedestrian Hit,Curve,Rainy,Dawn/Dusk,Moderate,Unknown,42
+ACC00698,Bhavnagar,Talaja PS,2024-03-21 05:57:00,23.991476,71.296171,SH-41,State Highway,Damage Only,1.0,0,0.0,0,0,0,0.0,0,0,0.0,Pedestrian Hit,Speed Breaker,Clear,Daylight,Poor,Mobile Phone Use,7
+ACC00710,Ahmedabad,Bodakdev PS,2023-11-27 17:01:00,20.88161,70.433345,NH-53,District Road,Damage Only,1.0,0,0.0,0,0,0,0.0,0,0,0.0,Head-On,Straight Road,Cloudy,Daylight,Good,No Seatbelt,28
+ACC00711,Rajkot,Rajkot Central PS,2024-02-29 17:04:00,22.477519,71.101498,Industrial Road,State Highway,Minor,4.0,0,0.0,3,0,0,1.0,0,0,1.0,Single Vehicle,Pothole Area,Hazy,Dawn/Dusk,Unknown,Wrong Side Driving,41
+ACC00712,Mehsana,Kadi PS,2021-11-10 14:34:00,21.129663,72.705165,Ring Road,National Highway,Fatal,2.0,0,1.0,0,1,2,0.0,1,0,1.0,Side Impact,Junction/Intersection,Unknown,Daylight,Unknown,Mobile Phone Use,34
+ACC00715,Rajkot,Kalavad Road PS,2024-02-04 05:42:00,22.480504,70.890776,Expressway,District Road,Damage Only,4.0,0,0.0,0,0,0,0.0,0,0,0.0,Rear-End,Pothole Area,Rainy,Night - No Street Light,Moderate,Unknown,11
+ACC00719,Bhavnagar,Mahuva PS,2022-01-08 14:57:00,22.477519,72.332099,SH-20,State Highway,Minor,3.0,0,0.0,3,0,0,1.0,0,0,0.0,Side Impact,Junction/Intersection,Clear,Night - Street Light On,Moderate,Unknown,4
+ACC00721,Junagadh,Junagadh City PS,2023-09-30 10:57:00,23.087264,69.757614,Ring Road,Rural Road,Fatal,3.0,0,1.0,0,2,0,1.0,0,1,1.0,Side Impact,Unknown,Unknown,Dawn/Dusk,Good,No Helmet,27
+ACC00732,Mehsana,Mehsana City PS,2022-12-25 03:04:00,23.347711,68.99131,Airport Road,National Highway,Minor,3.0,0,0.0,2,0,0,2.0,0,0,1.0,Hit & Run,Bridge,Cloudy,Daylight,Poor,Unknown,37
+ACC00733,Bhavnagar,Palitana PS,2024-06-06 03:38:00,21.396727,73.184883,SH-41,Rural Road,Fatal,4.0,0,0.0,0,0,1,2.0,1,1,1.0,Rear-End,Bridge,Clear,Daylight,Unknown,No Helmet,15
+ACC00745,Vadodara,Waghodiya PS,2022-02-27 15:46:00,21.60585,71.891422,NH-53,State Highway,Minor,1.0,0,0.0,1,0,0,0.0,0,0,0.0,Hit & Run,Speed Breaker,Foggy,Night - Street Light On,Good,Unknown,19
+ACC00749,Rajkot,Mavdi PS,2024-11-13 14:51:00,22.477519,73.603182,SH-41,District Road,Minor,3.0,0,0.0,1,0,0,2.0,0,0,1.0,Pedestrian Hit,Pothole Area,Cloudy,Night - Street Light On,Good,Mobile Phone Use,20
+ACC00751,Gandhinagar,Sector 7 PS,2024-10-09 15:43:00,21.757513,71.893557,NH-53,District Road,Minor,3.0,0,0.0,3,0,0,2.0,0,0,0.0,Side Impact,Pothole Area,Cloudy,Dawn/Dusk,Moderate,Over Speeding,19
+ACC00753,Rajkot,Kalavad Road PS,2023-09-29 03:20:00,23.7658,70.588251,City Road,State Highway,Grievous,4.0,0,3.0,0,0,2,0.0,0,0,0.0,Pedestrian Hit,Speed Breaker,Foggy,Dawn/Dusk,Good,Wrong Side Driving,2
+ACC00762,Bhavnagar,Sihor PS,2024-09-23 06:28:00,22.611227,71.110642,NH-8,State Highway,Fatal,2.0,1,1.0,0,0,2,0.0,1,0,0.0,Single Vehicle,Bridge,Clear,Daylight,Moderate,Wrong Side Driving,23
+ACC00764,Vadodara,Gotri PS,2021-10-25 02:30:00,24.641864,69.656527,NH-8,State Highway,Grievous,4.0,0,2.0,0,0,0,1.0,0,1,0.0,Hit & Run,Junction/Intersection,Rainy,Night - No Street Light,Unknown,Over Speeding,32
+ACC00766,Anand,Anand City PS,2024-02-25 02:45:00,20.769593,70.427983,Ring Road,State Highway,Minor,4.0,0,0.0,3,0,0,1.0,0,0,1.0,Side Impact,Flyover,Foggy,Night - No Street Light,Poor,Mobile Phone Use,6
+ACC00768,Bharuch,Ankleshwar PS,2024-03-05 06:22:00,20.982494,72.359431,SH-14,State Highway,Fatal,2.0,2,0.0,1,2,2,1.0,1,0,0.0,Side Impact,Pothole Area,Unknown,Night - Street Light On,Moderate,Mobile Phone Use,39
+ACC00770,Ahmedabad,Bodakdev PS,2024-02-02 12:00:00,23.835159,71.21885,Airport Road,National Highway,Minor,1.0,0,0.0,2,0,0,2.0,0,0,1.0,Rollover,Speed Breaker,Hazy,Dawn/Dusk,Moderate,Mobile Phone Use,33
+ACC00787,Vadodara,Fatehgunj PS,2022-02-07 02:39:00,21.914237,70.008335,NH-53,Urban Road,Damage Only,3.0,0,0.0,0,0,0,0.0,0,0,0.0,Rear-End,Curve,Cloudy,Night - Street Light On,Unknown,Unknown,29
+ACC00793,Bharuch,Amod PS,2021-06-29 01:10:00,21.618652,71.77204,NH-48,Rural Road,Fatal,3.0,1,2.0,0,2,0,1.0,1,1,0.0,Rollover,Unknown,Rainy,Night - Street Light On,Unknown,Overloading,42
+ACC00796,Bhavnagar,Sihor PS,2023-09-14 13:26:00,23.063831,71.578357,Industrial Road,Urban Road,Damage Only,4.0,0,0.0,0,0,0,0.0,0,0,0.0,Side Impact,Curve,Cloudy,Daylight,Poor,Signal Jumping,21
+ACC00804,Ahmedabad,Maninagar PS,2021-09-06 00:15:00,23.643561,69.801322,NH-53,National Highway,Damage Only,3.0,0,0.0,0,0,0,0.0,0,0,0.0,Head-On,Junction/Intersection,Clear,Dawn/Dusk,Good,Overloading,8
+ACC00805,Ahmedabad,Chandkheda PS,2021-07-08 11:11:00,20.970781,72.669486,Industrial Road,State Highway,Minor,3.0,0,0.0,1,0,0,2.0,0,0,0.0,Pedestrian Hit,Flyover,Clear,Daylight,Moderate,Signal Jumping,34
+ACC00806,Mehsana,Visnagar PS,2021-03-03 10:54:00,23.581079,71.328244,NH-8,Urban Road,Minor,4.0,0,0.0,3,0,0,1.0,0,0,1.0,Hit & Run,Curve,Hazy,Dawn/Dusk,Good,Wrong Side Driving,3
+ACC00816,Rajkot,Rajkot Central PS,2024-11-26 00:26:00,21.049134,72.66318,NH-8,Urban Road,Grievous,2.0,0,1.0,2,0,1,0.0,0,0,1.0,Head-On,Junction/Intersection,Cloudy,Dawn/Dusk,Poor,Overloading,34
+ACC00818,Vadodara,Manjalpur PS,2021-01-29 15:50:00,20.400357,70.010133,SH-6,Rural Road,Grievous,2.0,0,1.0,1,0,0,1.0,0,0,0.0,Hit & Run,Flyover,Foggy,Dawn/Dusk,Unknown,Mobile Phone Use,9
+ACC00819,Mehsana,Kadi PS,2022-03-25 17:32:00,20.765584,70.436255,SH-14,State Highway,Grievous,3.0,0,1.0,2,0,1,0.0,0,0,1.0,Single Vehicle,Flyover,Unknown,Night - No Street Light,Unknown,Over Speeding,6
+ACC00820,Junagadh,Manavadar PS,2024-03-22 16:58:00,22.386369,69.039307,NH-48,Rural Road,Damage Only,4.0,0,0.0,0,0,0,0.0,0,0,0.0,Side Impact,Flyover,Hazy,Dawn/Dusk,Poor,Over Speeding,13
+ACC00827,Vadodara,Sayajigunj PS,2021-11-22 15:24:00,22.477519,71.458087,City Road,State Highway,Grievous,2.0,0,1.0,1,0,0,1.0,0,1,0.0,Pedestrian Hit,Straight Road,Clear,Night - Street Light On,Moderate,Drunk Driving,14
+ACC00834,Junagadh,Veraval PS,2022-08-22 08:10:00,23.838723,71.731226,Bypass Road,State Highway,Damage Only,1.0,0,0.0,0,0,0,0.0,0,0,0.0,Side Impact,Flyover,Clear,Night - Street Light On,Moderate,Mobile Phone Use,17
+ACC00841,Rajkot,Kalavad Road PS,2022-11-28 17:43:00,20.981691,72.694252,City Road,State Highway,Damage Only,1.0,0,0.0,0,0,0,0.0,0,0,0.0,Head-On,Junction/Intersection,Cloudy,Night - No Street Light,Poor,Unknown,34
+ACC00846,Surat,Udhna PS,2024-04-15 03:21:00,20.615267,71.862339,NH-48,National Highway,Minor,1.0,0,0.0,3,0,0,1.0,0,0,0.0,Rear-End,Junction/Intersection,Cloudy,Dawn/Dusk,Poor,Mobile Phone Use,35
+ACC00852,Bhavnagar,Bhavnagar City PS,2021-04-20 03:42:00,23.279096,71.250296,SH-41,State Highway,Minor,3.0,0,0.0,1,0,0,2.0,0,0,1.0,Head-On,Speed Breaker,Hazy,Daylight,Poor,Mobile Phone Use,31
+ACC00864,Bhavnagar,Talaja PS,2021-04-08 04:55:00,22.447236,68.695452,SH-14,District Road,Damage Only,4.0,0,0.0,0,0,0,0.0,0,0,0.0,Side Impact,Curve,Cloudy,Night - Street Light On,Poor,Drunk Driving,0
+ACC00869,Surat,Varachha PS,2024-01-10 14:59:00,21.31858,72.714685,Airport Road,State Highway,Grievous,4.0,0,3.0,1,0,2,0.0,0,0,1.0,Single Vehicle,Curve,Clear,Night - Street Light On,Poor,Unknown,5
+ACC00879,Bhavnagar,Sihor PS,2023-05-10 15:46:00,22.512814,70.785376,SH-41,Rural Road,Minor,1.0,0,0.0,2,0,0,0.0,0,0,0.0,Side Impact,Unknown,Hazy,Night - No Street Light,Moderate,Unknown,11
+ACC00886,Rajkot,Rajkot Central PS,2021-09-16 06:38:00,23.969368,71.250296,SH-14,District Road,Minor,2.0,0,0.0,2,0,0,1.0,0,0,1.0,Rollover,Bridge,Unknown,Daylight,Good,Unknown,7
+ACC00889,Ahmedabad,Bodakdev PS,2021-12-26 02:29:00,21.012277,72.688312,Industrial Road,Urban Road,Minor,2.0,0,0.0,3,0,0,2.0,0,0,0.0,Single Vehicle,Curve,Clear,Night - No Street Light,Moderate,Signal Jumping,34
+ACC00892,Gandhinagar,Mansa PS,2024-03-28 15:39:00,20.635803,71.902727,SH-41,District Road,Minor,2.0,0,0.0,1,0,0,1.0,0,0,0.0,Pedestrian Hit,Straight Road,Rainy,Night - Street Light On,Unknown,Drunk Driving,35
+ACC00898,Vadodara,Fatehgunj PS,2021-08-25 06:10:00,23.259215,71.000172,Bypass Road,National Highway,Fatal,4.0,1,0.0,0,0,2,0.0,0,1,0.0,Pedestrian Hit,Straight Road,Clear,Daylight,Good,Drunk Driving,31
+ACC00906,Mehsana,Unjha PS,2023-05-18 16:02:00,22.477519,72.322225,Bypass Road,Urban Road,Minor,4.0,0,0.0,1,0,0,0.0,0,0,0.0,Head-On,Straight Road,Unknown,Daylight,Poor,Over Speeding,4
+ACC00918,Vadodara,Gotri PS,2024-10-05 13:35:00,20.79201,70.570259,City Road,Urban Road,Minor,3.0,0,0.0,1,0,0,1.0,0,0,0.0,Pedestrian Hit,Pothole Area,Clear,Night - No Street Light,Good,Unknown,6
+ACC00919,Gandhinagar,Sector 21 PS,2024-04-04 13:07:00,20.302497,72.146659,NH-53,National Highway,Grievous,3.0,0,2.0,0,0,2,2.0,0,0,1.0,Hit & Run,Flyover,Unknown,Night - Street Light On,Poor,No Seatbelt,36
+ACC00920,Gandhinagar,Sector 21 PS,2024-05-23 13:44:00,23.941398,71.54483,Expressway,Rural Road,Grievous,3.0,0,1.0,0,0,0,1.0,0,1,0.0,Side Impact,Bridge,Clear,Night - No Street Light,Unknown,Unknown,17
+ACC00932,Vadodara,Fatehgunj PS,2023-05-08 10:44:00,20.598634,71.902998,SH-20,National Highway,Minor,1.0,0,0.0,1,0,0,0.0,0,0,1.0,Rear-End,Straight Road,Unknown,Dawn/Dusk,Moderate,Signal Jumping,35
+ACC00935,Surat,Varachha PS,2023-07-03 04:45:00,21.310362,73.215531,NH-27,National Highway,Minor,3.0,0,0.0,2,0,0,0.0,0,0,1.0,Rear-End,Curve,Clear,Night - Street Light On,Poor,Wrong Side Driving,15
+ACC00938,Bhavnagar,Bhavnagar City PS,2023-07-13 14:57:00,23.615123,69.94886,City Road,Urban Road,Minor,4.0,0,0.0,3,0,0,0.0,0,0,0.0,Single Vehicle,Bridge,Rainy,Daylight,Moderate,Unknown,8
+ACC00944,Surat,Udhna PS,2024-05-10 17:47:00,23.368174,68.932867,SH-6,National Highway,Grievous,2.0,0,3.0,0,0,0,1.0,0,1,0.0,Pedestrian Hit,Curve,Hazy,Dawn/Dusk,Moderate,Unknown,37
+ACC00953,Junagadh,Veraval PS,2021-08-30 14:31:00,23.347905,68.969209,SH-14,Urban Road,Grievous,1.0,0,3.0,2,0,1,2.0,0,1,0.0,Hit & Run,Flyover,Clear,Daylight,Moderate,Mobile Phone Use,37
+ACC00959,Bhavnagar,Talaja PS,2024-10-25 00:00:00,21.279558,74.324238,NH-27,Urban Road,Minor,2.0,0,0.0,3,0,0,2.0,0,0,1.0,Rollover,Junction/Intersection,Hazy,Night - No Street Light,Poor,Wrong Side Driving,26
+ACC00961,Rajkot,Rajkot Central PS,2021-03-14 08:21:00,21.718257,71.947875,SH-6,Urban Road,Fatal,3.0,2,1.0,0,0,0,2.0,1,1,0.0,Single Vehicle,Bridge,Foggy,Night - Street Light On,Poor,Overloading,19
+ACC00978,Rajkot,Kalawad PS,2024-01-01 22:38:00,20.408976,71.934536,NH-53,Rural Road,Damage Only,1.0,0,0.0,0,0,0,0.0,0,0,0.0,Rollover,Bridge,Rainy,Night - No Street Light,Poor,Mobile Phone Use,38
+ACC01001,Mehsana,Kadi PS,2021-07-07 01:35:00,20.309584,71.924946,NH-8,State Highway,Grievous,1.0,0,2.0,0,0,0,0.0,0,0,1.0,Head-On,Flyover,Rainy,Night - Street Light On,Unknown,Over Speeding,38
+ACC01010,Surat,Adajan PS,2022-11-26 22:36:00,22.55992,71.531589,SH-20,National Highway,Minor,1.0,0,0.0,3,0,0,1.0,0,0,1.0,Rear-End,Curve,Unknown,Night - No Street Light,Moderate,Drunk Driving,14
+ACC01016,Gandhinagar,Mansa PS,2022-03-30 09:45:00,20.435772,71.955516,Ring Road,National Highway,Minor,4.0,0,0.0,2,0,0,0.0,0,0,1.0,Rollover,Speed Breaker,Rainy,Night - Street Light On,Poor,Mobile Phone Use,38
+ACC01017,Anand,Khambhat PS,2021-02-05 16:48:00,23.12396,69.020456,NH-48,District Road,Damage Only,3.0,0,0.0,0,0,0,0.0,0,0,0.0,Rollover,Bridge,Rainy,Dawn/Dusk,Moderate,Unknown,22
+ACC01056,Bharuch,Amod PS,2021-08-02 07:00:00,22.58227,73.612084,NH-8,National Highway,Grievous,1.0,0,2.0,2,0,0,1.0,0,0,0.0,Head-On,Junction/Intersection,Unknown,Night - Street Light On,Unknown,Mobile Phone Use,20
+ACC01060,Bharuch,Ankleshwar PS,2022-09-09 01:24:00,23.679346,73.834016,Industrial Road,National Highway,Damage Only,2.0,0,0.0,0,0,0,0.0,0,0,0.0,Rollover,Bridge,Rainy,Night - No Street Light,Unknown,Signal Jumping,1
+ACC01062,Bhavnagar,Sihor PS,2024-05-15 13:20:00,24.001275,71.466579,SH-20,Rural Road,Minor,2.0,0,0.0,1,0,0,0.0,0,0,0.0,Head-On,Straight Road,Rainy,Night - No Street Light,Poor,No Helmet,17
+ACC01070,Bhavnagar,Mahuva PS,2024-03-24 08:56:00,23.751787,73.808022,NH-48,National Highway,Damage Only,3.0,0,0.0,0,0,0,0.0,0,0,0.0,Rollover,Speed Breaker,Clear,Daylight,Good,Over Speeding,1
+ACC01077,Ahmedabad,Bapunagar PS,2022-05-09 18:05:00,22.477519,71.455621,SH-41,Urban Road,Damage Only,2.0,0,0.0,0,0,0,0.0,0,0,0.0,Rollover,Junction/Intersection,Rainy,Night - No Street Light,Poor,Drunk Driving,14
+ACC01083,Anand,Khambhat PS,2021-03-29 11:07:00,23.178683,68.952824,SH-6,District Road,Damage Only,1.0,0,0.0,0,0,0,0.0,0,0,0.0,Head-On,Bridge,Cloudy,Night - Street Light On,Unknown,Signal Jumping,22
+ACC01085,Gandhinagar,Mansa PS,2022-12-20 03:54:00,23.923328,71.487117,Bypass Road,Urban Road,Grievous,4.0,0,3.0,2,0,0,0.0,0,1,1.0,Rear-End,Straight Road,Cloudy,Night - No Street Light,Moderate,Over Speeding,17
+ACC01090,Gandhinagar,Dehgam PS,2023-04-14 06:11:00,20.459392,69.980848,NH-53,Urban Road,Minor,1.0,0,0.0,1,0,0,2.0,0,0,0.0,Rear-End,Junction/Intersection,Unknown,Night - Street Light On,Moderate,No Seatbelt,9
+ACC01091,Surat,Katargam PS,2022-09-18 12:33:00,23.262694,71.091814,NH-53,State Highway,Grievous,1.0,0,3.0,0,0,0,1.0,0,1,1.0,Rollover,Pothole Area,Unknown,Night - Street Light On,Good,Signal Jumping,31
+ACC01098,Ahmedabad,Bapunagar PS,2024-09-28 03:20:00,22.570311,68.672788,NH-8,National Highway,Minor,4.0,0,0.0,3,0,0,1.0,0,0,1.0,Hit & Run,Bridge,Unknown,Night - No Street Light,Unknown,Mobile Phone Use,0
+ACC01099,Vadodara,Fatehgunj PS,2023-08-08 12:03:00,22.400919,70.973975,NH-48,District Road,Damage Only,3.0,0,0.0,0,0,0,0.0,0,0,0.0,Rollover,Bridge,Unknown,Daylight,Good,Unknown,41
+ACC01100,Mehsana,Visnagar PS,2024-06-23 18:08:00,21.483567,71.699068,Expressway,District Road,Grievous,3.0,0,2.0,0,0,1,2.0,0,1,1.0,Pedestrian Hit,Flyover,Rainy,Dawn/Dusk,Moderate,Wrong Side Driving,42
+ACC01105,Ahmedabad,Naranpura PS,2022-05-16 14:05:00,22.5076,68.682542,Industrial Road,State Highway,Damage Only,3.0,0,0.0,0,0,0,0.0,0,0,0.0,Rollover,Pothole Area,Foggy,Night - No Street Light,Moderate,Unknown,0
+ACC01109,Gandhinagar,Sector 7 PS,2022-04-01 11:29:00,22.477519,69.104663,NH-27,Urban Road,Grievous,1.0,0,2.0,2,0,2,0.0,0,1,0.0,Pedestrian Hit,Curve,Hazy,Night - No Street Light,Good,Unknown,13
+ACC01118,Bhavnagar,Palitana PS,2024-01-05 00:25:00,24.084388,71.250296,SH-41,Urban Road,Minor,3.0,0,0.0,1,0,0,2.0,0,0,1.0,Head-On,Straight Road,Rainy,Daylight,Moderate,No Helmet,7
+ACC01128,Bhavnagar,Sihor PS,2022-08-14 17:54:00,20.403409,69.998995,NH-27,Urban Road,Minor,1.0,0,0.0,1,0,0,0.0,0,0,1.0,Single Vehicle,Flyover,Clear,Daylight,Poor,Wrong Side Driving,9
+ACC01131,Vadodara,Gotri PS,2021-06-06 14:58:00,23.813028,71.831335,NH-8,Urban Road,Minor,4.0,0,0.0,3,0,0,0.0,0,0,1.0,Rollover,Straight Road,Foggy,Night - No Street Light,Poor,Signal Jumping,40
+ACC01134,Rajkot,Bhaktinagar PS,2021-02-02 05:56:00,23.878155,71.270506,SH-20,District Road,Minor,2.0,0,0.0,2,0,0,1.0,0,0,1.0,Single Vehicle,Curve,Cloudy,Daylight,Moderate,Unknown,33
+ACC01137,Surat,Varachha PS,2023-01-29 07:16:00,22.477519,72.430016,SH-41,District Road,Minor,4.0,0,0.0,2,0,0,1.0,0,0,0.0,Rollover,Bridge,Rainy,Dawn/Dusk,Good,No Helmet,4
+ACC01140,Anand,Petlad PS,2021-09-05 15:06:00,20.363148,71.985765,Airport Road,District Road,Fatal,3.0,0,0.0,0,0,0,1.0,1,0,0.0,Side Impact,Junction/Intersection,Hazy,Dawn/Dusk,Moderate,Over Speeding,38
+ACC01146,Bhavnagar,Bhavnagar City PS,2021-12-06 05:49:00,21.808457,69.985546,SH-41,District Road,Grievous,2.0,0,1.0,1,0,0,0.0,0,0,0.0,Rear-End,Junction/Intersection,Foggy,Daylight,Moderate,Signal Jumping,29
+ACC01157,Vadodara,Fatehgunj PS,2022-12-19 00:48:00,20.943415,72.281236,City Road,District Road,Minor,3.0,0,0.0,1,0,0,2.0,0,0,0.0,Hit & Run,Junction/Intersection,Cloudy,Night - Street Light On,Unknown,Wrong Side Driving,39
+ACC01159,Rajkot,Mavdi PS,2021-05-17 15:53:00,20.280955,71.971496,NH-48,State Highway,Grievous,2.0,0,0.0,0,0,1,1.0,0,0,0.0,Single Vehicle,Speed Breaker,Rainy,Night - Street Light On,Poor,Wrong Side Driving,38
+ACC01166,Mehsana,Unjha PS,2022-02-10 16:27:00,21.324614,74.269293,NH-48,State Highway,Fatal,2.0,0,1.0,0,1,2,2.0,1,0,0.0,Rollover,Speed Breaker,Foggy,Night - No Street Light,Unknown,Mobile Phone Use,26
+ACC01169,Junagadh,Manavadar PS,2024-03-15 01:03:00,22.286739,71.734247,NH-27,District Road,Grievous,4.0,0,2.0,0,0,1,0.0,0,1,1.0,Head-On,Junction/Intersection,Foggy,Daylight,Unknown,Unknown,30
+ACC01177,Ahmedabad,Bodakdev PS,2024-01-09 03:26:00,24.056149,71.250296,City Road,District Road,Damage Only,1.0,0,0.0,0,0,0,0.0,0,0,0.0,Hit & Run,Junction/Intersection,Unknown,Night - Street Light On,Good,No Helmet,7
+ACC01184,Gandhinagar,Sector 21 PS,2022-05-13 12:52:00,23.965841,71.544741,NH-27,National Highway,Minor,3.0,0,0.0,2,0,0,2.0,0,0,1.0,Side Impact,Speed Breaker,Cloudy,Dawn/Dusk,Moderate,Unknown,17
+ACC01189,Vadodara,Manjalpur PS,2021-01-21 00:00:00,21.432127,74.266999,Expressway,State Highway,Minor,2.0,0,0.0,1,0,0,1.0,0,0,0.0,Hit & Run,Curve,Hazy,Daylight,Poor,Unknown,26
+ACC01200,Junagadh,Veraval PS,2024-01-20 17:25:00,21.382025,72.785582,City Road,District Road,Minor,3.0,0,0.0,1,0,0,1.0,0,0,1.0,Hit & Run,Straight Road,Rainy,Dawn/Dusk,Poor,Signal Jumping,5
+ACC01207,Rajkot,Bhaktinagar PS,2021-03-31 18:07:00,20.37003,72.126296,NH-53,District Road,Fatal,4.0,1,0.0,1,2,2,0.0,1,1,0.0,Side Impact,Speed Breaker,Foggy,Night - No Street Light,Moderate,Wrong Side Driving,36
+ACC01216,Bhavnagar,Palitana PS,2022-03-12 21:08:00,24.692141,69.73218,NH-53,District Road,Damage Only,4.0,0,0.0,0,0,0,0.0,0,0,0.0,Pedestrian Hit,Curve,Foggy,Night - Street Light On,Moderate,No Seatbelt,32
+ACC01218,Surat,Udhna PS,2023-05-17 19:12:00,23.772531,69.948011,SH-6,Rural Road,Grievous,4.0,0,2.0,1,0,1,0.0,0,1,1.0,Side Impact,Straight Road,Hazy,Night - Street Light On,Good,Unknown,8
+ACC01221,Surat,Varachha PS,2024-06-12 10:10:00,23.762285,69.912283,Expressway,District Road,Minor,4.0,0,0.0,2,0,0,1.0,0,0,1.0,Pedestrian Hit,Unknown,Cloudy,Night - No Street Light,Good,Signal Jumping,8
+ACC01227,Vadodara,Fatehgunj PS,2023-07-12 16:41:00,22.322163,71.54393,SH-41,District Road,Grievous,3.0,0,0.0,2,0,1,1.0,0,1,0.0,Side Impact,Speed Breaker,Clear,Dawn/Dusk,Good,Wrong Side Driving,24
+ACC01233,Junagadh,Porbandar PS,2021-05-05 05:02:00,21.630809,71.95222,Airport Road,District Road,Grievous,3.0,0,3.0,2,0,2,0.0,0,0,1.0,Rear-End,Unknown,Hazy,Night - No Street Light,Good,Wrong Side Driving,19
+ACC01234,Bhavnagar,Palitana PS,2024-05-06 15:55:00,23.877838,71.167966,SH-41,State Highway,Fatal,3.0,1,1.0,0,2,0,1.0,1,0,1.0,Side Impact,Curve,Hazy,Night - No Street Light,Good,Wrong Side Driving,33
+ACC01237,Mehsana,Unjha PS,2022-10-02 04:02:00,22.692198,70.996969,SH-14,Rural Road,Minor,3.0,0,0.0,1,0,0,2.0,0,0,1.0,Rollover,Junction/Intersection,Hazy,Night - No Street Light,Good,Unknown,23
+ACC01238,Gandhinagar,Dehgam PS,2021-11-22 06:00:00,23.571227,71.920155,NH-8,District Road,Damage Only,4.0,0,0.0,0,0,0,0.0,0,0,0.0,Single Vehicle,Bridge,Unknown,Night - No Street Light,Good,Unknown,25
+ACC01240,Ahmedabad,Bodakdev PS,2022-01-30 22:00:00,20.936249,72.24038,City Road,National Highway,Minor,2.0,0,0.0,2,0,0,1.0,0,0,1.0,Single Vehicle,Straight Road,Hazy,Daylight,Unknown,Unknown,39
+ACC01243,Mehsana,Kadi PS,2023-10-14 10:20:00,22.514224,73.634724,Airport Road,District Road,Damage Only,1.0,0,0.0,0,0,0,0.0,0,0,0.0,Rollover,Straight Road,Cloudy,Night - Street Light On,Unknown,Unknown,20
+ACC01249,Bharuch,Jhagadia PS,2022-11-28 20:02:00,23.631106,73.80193,SH-20,District Road,Damage Only,3.0,0,0.0,0,0,0,0.0,0,0,0.0,Rear-End,Speed Breaker,Cloudy,Night - Street Light On,Poor,Mobile Phone Use,1
+ACC01251,Junagadh,Porbandar PS,2021-08-22 10:40:00,23.868023,71.890965,Expressway,Urban Road,Minor,2.0,0,0.0,3,0,0,1.0,0,0,1.0,Head-On,Bridge,Cloudy,Dawn/Dusk,Good,Signal Jumping,40
+ACC01257,Ahmedabad,Bapunagar PS,2024-09-22 03:25:00,20.430304,69.906079,NH-27,State Highway,Minor,3.0,0,0.0,3,0,0,0.0,0,0,1.0,Rear-End,Junction/Intersection,Foggy,Dawn/Dusk,Unknown,Over Speeding,9
+ACC01261,Anand,Borsad PS,2023-01-04 19:47:00,22.477519,70.949739,NH-27,Urban Road,Fatal,3.0,0,0.0,0,2,0,1.0,0,1,1.0,Side Impact,Junction/Intersection,Foggy,Dawn/Dusk,Good,Mobile Phone Use,11
+ACC01266,Surat,Piplod PS,2022-10-22 09:15:00,23.092905,71.337147,NH-48,Urban Road,Damage Only,4.0,0,0.0,0,0,0,0.0,0,0,0.0,Single Vehicle,Junction/Intersection,Hazy,Daylight,Good,Drunk Driving,16
+ACC01271,Bharuch,Ankleshwar PS,2024-04-17 04:11:00,20.317081,72.226595,NH-27,Urban Road,Minor,3.0,0,0.0,3,0,0,1.0,0,0,0.0,Single Vehicle,Flyover,Clear,Daylight,Good,Wrong Side Driving,36
+ACC01276,Gandhinagar,Kalol PS,2022-07-09 12:27:00,23.167847,71.635516,Expressway,State Highway,Fatal,3.0,0,2.0,1,2,1,0.0,1,1,0.0,Single Vehicle,Bridge,Rainy,Night - No Street Light,Moderate,Signal Jumping,21
+ACC01279,Rajkot,Bhaktinagar PS,2021-06-20 03:25:00,22.470238,71.009999,NH-48,District Road,Grievous,1.0,0,3.0,1,0,0,0.0,0,1,0.0,Rear-End,Unknown,Rainy,Dawn/Dusk,Moderate,No Seatbelt,41
+ACC01320,Bharuch,Bharuch City PS,2021-02-14 09:26:00,21.548547,71.745145,Industrial Road,Rural Road,Minor,1.0,0,0.0,2,0,0,0.0,0,0,1.0,Hit & Run,Speed Breaker,Foggy,Daylight,Moderate,Unknown,42
+ACC01326,Mehsana,Mehsana City PS,2024-11-29 06:24:00,22.477519,72.366224,Industrial Road,State Highway,Grievous,3.0,0,3.0,2,0,0,0.0,0,0,0.0,Side Impact,Speed Breaker,Rainy,Daylight,Poor,No Seatbelt,4
+ACC01333,Rajkot,Bhaktinagar PS,2024-09-05 18:49:00,20.850235,70.621132,NH-53,District Road,Grievous,1.0,0,3.0,0,0,2,1.0,0,1,1.0,Head-On,Flyover,Unknown,Dawn/Dusk,Poor,Unknown,6
+ACC01335,Gandhinagar,Mansa PS,2021-05-23 20:23:00,23.366554,68.892426,Airport Road,Urban Road,Grievous,4.0,0,1.0,0,0,2,2.0,0,0,1.0,Side Impact,Bridge,Clear,Night - Street Light On,Good,Unknown,37
+ACC01343,Surat,Katargam PS,2021-07-07 15:44:00,23.124039,69.021392,Airport Road,State Highway,Fatal,2.0,1,2.0,0,0,2,2.0,0,0,0.0,Rear-End,Speed Breaker,Foggy,Night - No Street Light,Moderate,Overloading,22
+ACC01357,Rajkot,Mavdi PS,2023-04-16 19:13:00,23.016344,71.250296,NH-53,State Highway,Grievous,3.0,0,2.0,0,0,2,2.0,0,0,1.0,Head-On,Unknown,Cloudy,Night - Street Light On,Good,Signal Jumping,16
+ACC01365,Mehsana,Patan PS,2022-11-09 06:05:00,23.434464,68.996088,City Road,State Highway,Minor,3.0,0,0.0,2,0,0,0.0,0,0,1.0,Side Impact,Junction/Intersection,Rainy,Dawn/Dusk,Poor,Signal Jumping,37
+ACC01366,Anand,Vallabh Vidyanagar PS,2024-09-29 11:07:00,22.508434,71.429737,Airport Road,Urban Road,Minor,4.0,0,0.0,1,0,0,2.0,0,0,0.0,Single Vehicle,Junction/Intersection,Foggy,Night - No Street Light,Good,Mobile Phone Use,14
+ACC01372,Mehsana,Kadi PS,2023-08-14 05:38:00,20.606916,71.819961,Expressway,National Highway,Fatal,4.0,2,0.0,0,1,2,2.0,0,1,0.0,Side Impact,Curve,Clear,Night - Street Light On,Poor,Wrong Side Driving,35
+ACC01374,Vadodara,Gotri PS,2021-06-20 23:03:00,22.35019,69.080405,NH-27,District Road,Fatal,2.0,2,0.0,1,1,1,0.0,1,1,0.0,Rollover,Bridge,Hazy,Daylight,Poor,Overloading,13
+ACC01389,Surat,Adajan PS,2022-11-17 21:28:00,23.453852,71.38003,SH-14,National Highway,Grievous,2.0,0,1.0,0,0,0,1.0,0,1,0.0,Pedestrian Hit,Junction/Intersection,Hazy,Dawn/Dusk,Good,No Helmet,3
+ACC01391,Bharuch,Vagra PS,2021-12-31 23:55:00,20.575436,71.935455,SH-6,National Highway,Damage Only,1.0,0,0.0,0,0,0,0.0,0,0,0.0,Hit & Run,Speed Breaker,Clear,Daylight,Moderate,Unknown,35
+ACC01394,Junagadh,Keshod PS,2022-12-01 22:26:00,23.873513,71.865522,Industrial Road,Rural Road,Grievous,2.0,0,2.0,0,0,0,1.0,0,1,1.0,Rollover,Straight Road,Rainy,Dawn/Dusk,Poor,Wrong Side Driving,40
+ACC01397,Anand,Vallabh Vidyanagar PS,2021-04-18 19:15:00,22.477519,71.062848,Ring Road,District Road,Grievous,3.0,0,3.0,1,0,1,2.0,0,1,0.0,Rollover,Junction/Intersection,Hazy,Daylight,Unknown,Unknown,41
+ACC01401,Surat,Katargam PS,2024-11-20 08:15:00,23.568113,71.250296,Industrial Road,Urban Road,Damage Only,4.0,0,0.0,0,0,0,0.0,0,0,0.0,Side Impact,Junction/Intersection,Unknown,Daylight,Good,Unknown,3
+ACC01405,Ahmedabad,Naranpura PS,2024-07-04 17:50:00,22.900617,71.250296,Industrial Road,District Road,Minor,2.0,0,0.0,2,0,0,0.0,0,0,1.0,Pedestrian Hit,Flyover,Foggy,Night - Street Light On,Poor,Unknown,16
+ACC01406,Anand,Vallabh Vidyanagar PS,2023-11-16 23:12:00,20.980051,72.349639,Airport Road,State Highway,Minor,1.0,0,0.0,3,0,0,2.0,0,0,1.0,Rollover,Curve,Foggy,Night - Street Light On,Unknown,No Helmet,39
+ACC01407,Anand,Petlad PS,2022-06-06 23:02:00,23.669812,69.914212,SH-14,Urban Road,Grievous,1.0,0,2.0,1,0,1,0.0,0,1,0.0,Rear-End,Curve,Cloudy,Night - Street Light On,Poor,No Helmet,8
+ACC01414,Junagadh,Veraval PS,2024-12-16 15:27:00,23.575622,69.995383,NH-8,Urban Road,Fatal,1.0,2,2.0,1,1,0,1.0,0,0,0.0,Head-On,Flyover,Rainy,Night - No Street Light,Moderate,No Seatbelt,8
+ACC01418,Rajkot,Kalawad PS,2023-06-30 17:20:00,22.443425,71.591888,Industrial Road,State Highway,Damage Only,3.0,0,0.0,0,0,0,0.0,0,0,0.0,Hit & Run,Junction/Intersection,Cloudy,Night - No Street Light,Poor,Unknown,24
+ACC01426,Surat,Varachha PS,2022-07-24 15:43:00,22.561138,69.080066,SH-14,Urban Road,Grievous,3.0,0,2.0,1,0,0,1.0,0,0,0.0,Head-On,Curve,Clear,Dawn/Dusk,Unknown,Over Speeding,13
+ACC01431,Rajkot,Bhaktinagar PS,2021-05-14 08:55:00,21.291932,74.286786,NH-53,Urban Road,Grievous,1.0,0,3.0,2,0,0,0.0,0,1,0.0,Side Impact,Straight Road,Unknown,Night - No Street Light,Unknown,Wrong Side Driving,26
+ACC01434,Rajkot,Kalavad Road PS,2022-10-29 09:07:00,23.513119,71.823377,NH-53,District Road,Minor,1.0,0,0.0,2,0,0,1.0,0,0,0.0,Hit & Run,Flyover,Hazy,Night - No Street Light,Poor,Signal Jumping,25
+ACC01446,Bharuch,Amod PS,2024-09-20 05:55:00,22.517471,71.480084,NH-48,State Highway,Minor,2.0,0,0.0,1,0,0,1.0,0,0,1.0,Pedestrian Hit,Speed Breaker,Rainy,Night - Street Light On,Moderate,No Helmet,14
+ACC01455,Surat,Adajan PS,2023-07-19 10:55:00,20.738295,70.533547,Ring Road,State Highway,Grievous,3.0,0,3.0,1,0,0,1.0,0,0,1.0,Side Impact,Speed Breaker,Foggy,Dawn/Dusk,Unknown,Unknown,6
+ACC01464,Mehsana,Mehsana City PS,2022-05-31 12:51:00,24.588696,68.704901,Expressway,Urban Road,Damage Only,3.0,0,0.0,0,0,0,0.0,0,0,0.0,Hit & Run,Bridge,Unknown,Night - Street Light On,Poor,Drunk Driving,10
+ACC01466,Ahmedabad,Bodakdev PS,2021-03-14 12:29:00,23.072547,71.179952,Ring Road,District Road,Minor,2.0,0,0.0,1,0,0,2.0,0,0,1.0,Single Vehicle,Speed Breaker,Foggy,Night - No Street Light,Good,No Seatbelt,16
+ACC01472,Gandhinagar,Mansa PS,2023-02-13 11:44:00,21.82401,69.865033,NH-27,State Highway,Minor,4.0,0,0.0,2,0,0,0.0,0,0,0.0,Head-On,Flyover,Unknown,Night - No Street Light,Good,Wrong Side Driving,29
+ACC01474,Gandhinagar,Dehgam PS,2022-05-15 06:15:00,24.583977,68.80114,Bypass Road,District Road,Minor,4.0,0,0.0,2,0,0,1.0,0,0,1.0,Rear-End,Bridge,Clear,Night - Street Light On,Good,Unknown,10
+ACC01475,Mehsana,Mehsana City PS,2024-03-19 00:26:00,22.322575,71.523817,NH-8,State Highway,Damage Only,4.0,0,0.0,0,0,0,0.0,0,0,0.0,Hit & Run,Pothole Area,Hazy,Night - No Street Light,Good,Overloading,24
+ACC01476,Mehsana,Mehsana City PS,2024-07-27 13:11:00,22.395343,71.537281,SH-41,Urban Road,Minor,4.0,0,0.0,3,0,0,1.0,0,0,0.0,Rollover,Straight Road,Unknown,Night - No Street Light,Good,Unknown,24
+ACC01484,Bharuch,Bharuch City PS,2023-03-15 08:34:00,23.599524,71.820759,SH-6,Urban Road,Minor,4.0,0,0.0,2,0,0,2.0,0,0,1.0,Rear-End,Speed Breaker,Foggy,Daylight,Unknown,No Seatbelt,25
+ACC01494,Surat,Adajan PS,2022-06-27 08:33:00,22.656158,71.116922,SH-20,National Highway,Minor,3.0,0,0.0,2,0,0,1.0,0,0,0.0,Rear-End,Speed Breaker,Unknown,Daylight,Poor,Signal Jumping,23
+ACC01499,Ahmedabad,Maninagar PS,2021-02-13 04:43:00,23.335218,68.618295,Bypass Road,National Highway,Grievous,4.0,0,1.0,2,0,2,2.0,0,0,0.0,Side Impact,Junction/Intersection,Clear,Dawn/Dusk,Poor,Unknown,18
+ACC01500,Gandhinagar,Kalol PS,2023-05-01 04:55:00,23.091076,71.250296,NH-27,State Highway,Damage Only,2.0,0,0.0,0,0,0,0.0,0,0,0.0,Side Impact,Pothole Area,Unknown,Dawn/Dusk,Poor,Mobile Phone Use,16

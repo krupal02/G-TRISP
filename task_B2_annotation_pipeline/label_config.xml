@@ -1,0 +1,15 @@
+<View>
+  <Labels name="label" toName="image">
+    <Label value="car" background="#FFA500"/>
+    <Label value="truck" background="#8B0000"/>
+    <Label value="bus" background="#008000"/>
+    <Label value="motorcycle" background="#0000FF"/>
+    <Label value="bicycle" background="#800080"/>
+    <Label value="auto_rickshaw" background="#FFD700"/>
+    <Label value="tempo" background="#FF4500"/>
+    <Label value="pedestrian" background="#FF69B4"/>
+    <Label value="traffic_sign" background="#00CED1"/>
+    <Label value="traffic_light" background="#2E8B57"/>
+  </Labels>
+  <Image name="image" value="$image"/>
+</View>

@@ -1,0 +1,4 @@
+label-studio
+opencv-python
+pandas
+tqdm

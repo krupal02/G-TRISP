@@ -1,0 +1,125 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "file_name": "frame_000000.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 2,
+      "file_name": "frame_000010.jpg",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 2,
+      "bbox": [
+        656.64,
+        448.2,
+        193.92,
+        281.88
+      ],
+      "area": 54662.17,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 1,
+      "category_id": 0,
+      "bbox": [
+        604.8,
+        489.24,
+        94.08,
+        109.08
+      ],
+      "area": 10262.25,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 2,
+      "category_id": 0,
+      "bbox": [
+        687.36,
+        349.92,
+        78.72,
+        77.76
+      ],
+      "area": 6121.27,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        1311.36,
+        453.6,
+        90.24,
+        112.32
+      ],
+      "area": 10135.76,
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        1056.0,
+        648.0,
+        48.0,
+        64.8
+      ],
+      "area": 3110.4,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 0,
+      "name": "car"
+    },
+    {
+      "id": 1,
+      "name": "truck"
+    },
+    {
+      "id": 2,
+      "name": "bus"
+    },
+    {
+      "id": 3,
+      "name": "motorcycle"
+    },
+    {
+      "id": 4,
+      "name": "bicycle"
+    },
+    {
+      "id": 5,
+      "name": "auto_rickshaw"
+    },
+    {
+      "id": 6,
+      "name": "tempo"
+    },
+    {
+      "id": 7,
+      "name": "pedestrian"
+    },
+    {
+      "id": 8,
+      "name": "traffic_sign"
+    },
+    {
+      "id": 9,
+      "name": "traffic_light"
+    }
+  ]
+}

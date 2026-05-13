@@ -1,0 +1,113 @@
+[
+  {
+    "id": 1,
+    "data": {
+      "image": "/data/local-files/?d=outputs/frames/frame_000000.jpg"
+    },
+    "annotations": [
+      {
+        "id": 101,
+        "result": [
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 34.2,
+              "y": 41.5,
+              "width": 10.1,
+              "height": 26.1,
+              "rotation": 0,
+              "rectanglelabels": ["bus"]
+            },
+            "origin": "manual",
+            "to_name": "image",
+            "from_name": "label",
+            "original_width": 1920,
+            "original_height": 1080
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 31.5,
+              "y": 45.3,
+              "width": 4.9,
+              "height": 10.1,
+              "rotation": 0,
+              "rectanglelabels": ["car"]
+            },
+            "origin": "manual",
+            "to_name": "image",
+            "from_name": "label",
+            "original_width": 1920,
+            "original_height": 1080
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "data": {
+      "image": "/data/local-files/?d=outputs/frames/frame_000010.jpg"
+    },
+    "annotations": [
+      {
+        "id": 102,
+        "result": [
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 35.8,
+              "y": 32.4,
+              "width": 4.1,
+              "height": 7.2,
+              "rotation": 0,
+              "rectanglelabels": ["car"]
+            },
+            "origin": "manual",
+            "to_name": "image",
+            "from_name": "label",
+            "original_width": 1920,
+            "original_height": 1080
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 68.3,
+              "y": 42.0,
+              "width": 4.7,
+              "height": 10.4,
+              "rotation": 0,
+              "rectanglelabels": ["truck"]
+            },
+            "origin": "manual",
+            "to_name": "image",
+            "from_name": "label",
+            "original_width": 1920,
+            "original_height": 1080
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 55.0,
+              "y": 60.0,
+              "width": 2.5,
+              "height": 6.0,
+              "rotation": 0,
+              "rectanglelabels": ["motorcycle"]
+            },
+            "origin": "manual",
+            "to_name": "image",
+            "from_name": "label",
+            "original_width": 1920,
+            "original_height": 1080
+          }
+        ]
+      }
+    ]
+  }
+]
